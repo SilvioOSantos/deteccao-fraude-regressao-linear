@@ -12,14 +12,16 @@ A hipótese testada e validada neste projeto é: **Contas mais novas apresentam 
 ### 1. Modelagem Estatística
 Foi estimado um modelo de regressão por Mínimos Quadrados Ordinários (OLS) utilizando a biblioteca `statsmodels`, obtendo a seguinte função matemática:
 
-$$\text{Valor\_Transação} = 1224.62 - 2.56 \times \text{Tempo\_Conta\_Dias}$$
+```text
+Valor_Transação = 1224.62 - 2.56 × Tempo_Conta_Dias
 
 * **Intercepto (R$ 1.224,62):** Representa o valor esperado para uma transação realizada no dia zero da abertura da conta.
 * **Coeficiente Angular (-2,56):** Indica que, a cada dia adicional de antiguidade da conta, o valor esperado da transação diminui em média 2,56 unidades monetárias.
 
 ### 2. Validação dos Pressupostos (Diagnóstico do Modelo)
 Para garantir a robustez das inferências, o modelo foi submetido a testes visuais de Homocedasticidade (espalhamento constante dos erros) e Normalidade (distribuição simétrica dos erros), confirmando que as inferências estatísticas são válidas e não enviesadas.
-![Painel de Diagnóstico do Modelo](grafico%20de%20regressão%20e%20dispersão,%20homocedasticidade....png)
+```markdown
+![Painel de Diagnóstico do Modelo](gr%C3%A1fico%20de%20regress%C3%A3o%20e%20dispers%C3%A3o,%20homocedasticidade....png)
 
 Os gráficos gerados na análise foram:
 * **grafico de regressão e dispersão, homocedasticidade...:** Painel contendo a linha de tendência, o comportamento dos resíduos e o histograma de normalidade.
