@@ -19,8 +19,6 @@ Valor_Transação = 1224.62 - 2.56 × Tempo_Conta_Dias
 ### 2. Validação dos Pressupostos (Diagnóstico do Modelo)
 Para garantir a robustez das inferências, o modelo foi submetido a testes visuais de Homocedasticidade (espalhamento constante dos erros) e Normalidade (distribuição simétrica dos erros), confirmando que as inferências estatísticas são válidas e não enviesadas.
 
-![Painel de Diagnóstico do Modelo](gr%C3%A1fico%20de%20regress%C3%A3o%20e%20dispers%C3%A3o,%20homocedasticidade....png)
-
 Os gráficos gerados na análise foram:
 * **grafico de regressão e dispersão, homocedasticidade...:** Painel contendo a linha de tendência, o comportamento dos resíduos e o histograma de normalidade.
 
@@ -34,7 +32,7 @@ Foi aplicada a seguinte regra de corte (*thresholds*) para geração de alertas:
 * **Resíduo Padronizado ≤ 1:** Baixo Risco / Normalidade
 
 Os resultados consolidados dessa volumetria podem ser acompanhados no arquivo **grafico de alerta.png** anexado a esta pasta.
-![Volumetria de Alertas por Risco](grafico%20de%20alerta.png)
+
 
 ## 🛠️ Tecnologias Utilizadas
 * **Python 3.x**
